@@ -40,22 +40,22 @@ Sensors → Perception → Mapping → Planning → Control → Actuation
 
 ## 🔍 Key Features
 
-- Real-time grid-based SLAM (simplified)
+- **Real-time grid-based SLAM (simplified)**
 * Builds a 2D occupancy grid
 * Updates map dynamically using sensor input
 
-- Autonomous Navigation
+- **Autonomous Navigation**
 * Uses A* algorithm for shortest path
 * Handles dynamic obstacles with re-planning
 
-- Computer Vision Integration
+- **Computer Vision Integration**
 * ORB feature extraction from live camera feed
 * Converts 2D keypoints → 3D point cloud (approximation)
 
-- Hardware-software integration
+- **Hardware-software integration**
 * Hardware - Raspberry Pi 4 model b L298N motor driver, 4-wheel differential drive system
 
-- Autonomous navigation to user-defined goals
+- **Autonomous navigation to user-defined goals**
 
 ---
 
